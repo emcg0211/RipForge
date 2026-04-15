@@ -6,7 +6,7 @@ Run:  python3 build_app.py
 """
 import os, sys, stat, subprocess, struct, zlib, shutil
 
-APP_NAME = "RipForge"
+APP_NAME = "Rip Forge"
 APP_DIR  = os.path.expanduser(f"~/Desktop/{APP_NAME}.app")
 CONTENTS = os.path.join(APP_DIR, "Contents")
 MACOS    = os.path.join(CONTENTS, "MacOS")
@@ -1087,7 +1087,7 @@ def build():
 <plist version="1.0"><dict>
   <key>CFBundleName</key><string>{APP_NAME}</string>
   <key>CFBundleDisplayName</key><string>{APP_NAME}</string>
-  <key>CFBundleIdentifier</key><string>com.ripforge.app</string>
+  <key>CFBundleIdentifier</key><string>com.rip-forge.app</string>
   <key>CFBundleVersion</key><string>2.0.0</string>
   <key>CFBundleShortVersionString</key><string>2.0</string>
   <key>CFBundleExecutable</key><string>{APP_NAME}</string>
